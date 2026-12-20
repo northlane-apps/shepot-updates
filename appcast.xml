@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>Shepot</title>
+    <item>
+      <title>Shepot 2.5.0</title>
+      <pubDate>Sun, 20 Dec 2026 06:40:43 +0000</pubDate>
+      <sparkle:version>2.5.0</sparkle:version>
+      <sparkle:shortVersionString>2.5.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Шёпот 2.5 — длинные диктовки без ожидания</h2><ul><li>Текст вставляется почти сразу, даже если вы говорили минуту или две: Шёпот распознаёт речь, пока вы говорите. Раньше после минуты речи приходилось ждать 3–4 секунды, теперь — меньше секунды.</li><li>Не теряются куски фраз. Раньше в длинной диктовке иногда пропадал конец фразы или её середина.</li><li>Обновления приходят сами. Включите «Обновлять автоматически» — новые версии будут ставиться, пока вы не диктуете, а здесь вы увидите, что стало лучше.</li></ul>]]></description>
+      <enclosure url="https://github.com/northlane-apps/shepot-updates/releases/download/v2.5.0/Shepot-2.5.0.zip" sparkle:edSignature="gLoQWnnWaKiPo2bWUD2Yg8XzBhkDSAzof/QmzNl5g+5sSVZ9gssyt3rNzrlSxa1HBnmzCBSuiqFT5j/aaFHiDQ==" length="5984914" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
