@@ -3,6 +3,15 @@
   <channel>
     <title>Shepot</title>
     <item>
+      <title>Shepot 2.6.2</title>
+      <pubDate>Wed, 23 Dec 2026 15:29:37 +0000</pubDate>
+      <sparkle:version>2.6.2</sparkle:version>
+      <sparkle:shortVersionString>2.6.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Шёпот 2.6.2 — обновления под защитой</h2><ul><li>Шёпот проверяет подпись у описания обновления и ссылок в нём. Если их кто-то подменит, вы их не увидите.</li><li>Архив с новой версией Шёпот проверяет до распаковки. Чужой архив не откроется.</li><li>Диктовка работает как раньше, делать ничего не нужно.</li></ul>]]></description>
+      <enclosure url="https://github.com/northlane-apps/shepot-updates/releases/download/v2.6.2/Shepot-2.6.2.zip" sparkle:edSignature="YMkmvnVirn4eH7Rs4rs6myLdOHNrIxTa0dRgjLNNZudLklErPEwoIVMnN7crSKfjQ5m7tKYmD5FMMrCAvyueDQ==" length="7254385" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Shepot 2.6.1</title>
       <pubDate>Wed, 23 Dec 2026 13:21:44 +0000</pubDate>
       <sparkle:version>2.6.1</sparkle:version>
@@ -40,3 +49,7 @@
     </item>
   </channel>
 </rss>
+<!-- sparkle-signatures:
+edSignature: KYra20o1x9sQyTLDvUWs//emdxudTIjs7LZ48caGw9uH5L1P9OTFGnRr35UkWmcVzqqAFD07NtOrfT/4k0xiBQ==
+length: 7265
+-->
