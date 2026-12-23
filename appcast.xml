@@ -3,6 +3,15 @@
   <channel>
     <title>Shepot</title>
     <item>
+      <title>Shepot 2.5.1</title>
+      <pubDate>Wed, 23 Dec 2026 09:55:02 +0000</pubDate>
+      <sparkle:version>2.5.1</sparkle:version>
+      <sparkle:shortVersionString>2.5.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Шёпот 2.5.1 — включается та копия, которой вы дали разрешения</h2><ul><li>Если на Mac оказалось несколько копий Шёпота, работать будет та, что лежит в «Программах». Раньше после перезагрузки могла включиться другая, и F5 молчал, хотя разрешения были выданы.</li><li>Открыли Шёпот из «Загрузок»? Он сам предложит переместиться в «Программы».</li><li>Прежняя версия Шёпота закрывается сама и больше не перехватывает F5 у новой.</li></ul>]]></description>
+      <enclosure url="https://github.com/northlane-apps/shepot-updates/releases/download/v2.5.1/Shepot-2.5.1.zip" sparkle:edSignature="9oDVOHa3xR+IEFq3ow6Ft6ct0hLQrmD3C7dZGgrGd+5kFskGwPBNGw6E0seA4xquff9oIfCCyB/ybYu8nk57Aw==" length="6018458" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Shepot 2.5.0</title>
       <pubDate>Sun, 20 Dec 2026 06:40:43 +0000</pubDate>
       <sparkle:version>2.5.0</sparkle:version>
