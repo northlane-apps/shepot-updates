@@ -3,6 +3,15 @@
   <channel>
     <title>Shepot</title>
     <item>
+      <title>Shepot 2.6.0</title>
+      <pubDate>Wed, 23 Dec 2026 12:15:00 +0000</pubDate>
+      <sparkle:version>2.6.0</sparkle:version>
+      <sparkle:shortVersionString>2.6.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Шёпот 2.6 — честный счётчик пользователей</h2><ul><li>Раз в неделю, когда вы диктуете, Шёпот прибавляет единицу к общему счётчику. Так видно, сколько людей им пользуется, нужен ли он и стоит ли его улучшать.</li><li>Имя, голос и тексты не передаются. Кто именно пользуется Шёпотом, счётчик не знает.</li><li>Не хотите участвовать? Выключите «Учитывать меня в числе пользователей» в настройках.</li><li>Чего-то не хватает или что-то мешает? Скажите тому, кто поделился с вами Шёпотом.</li><li>Подсказка о доступе при первом запуске подходит к macOS 27.3: там Apple убрала прежний переключатель. Если Шёпот уже работает, делать ничего не нужно.</li></ul>]]></description>
+      <enclosure url="https://github.com/northlane-apps/shepot-updates/releases/download/v2.6.0/Shepot-2.6.0.zip" sparkle:edSignature="q+jMi1WZdc1xzoSPFGnsSIQMvnusX7iKl2tvHEAlLY/FOUhPB/F++yur4CtH5KDXERldTXtbxg4X262rxGvzAQ==" length="6121186" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Shepot 2.5.1</title>
       <pubDate>Wed, 23 Dec 2026 09:55:02 +0000</pubDate>
       <sparkle:version>2.5.1</sparkle:version>
