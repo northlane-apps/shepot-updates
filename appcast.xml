@@ -3,6 +3,15 @@
   <channel>
     <title>Shepot</title>
     <item>
+      <title>Shepot 2.6.1</title>
+      <pubDate>Wed, 23 Dec 2026 13:21:44 +0000</pubDate>
+      <sparkle:version>2.6.1</sparkle:version>
+      <sparkle:shortVersionString>2.6.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[<h2>Шёпот 2.6.1 — новый значок</h2><ul><li>Вместо трёх полосок у Шёпота теперь золотая линия голоса. Такой же значок ищите в строке меню.</li><li>Пока вы говорите, линия в строке меню золотая и растёт вместе с голосом. Так видно, что Шёпот вас слышит.</li><li>Линия плавно бледнеет, значит текст готовится. Линия разорвана, значит диктовка сейчас не работает.</li></ul>]]></description>
+      <enclosure url="https://github.com/northlane-apps/shepot-updates/releases/download/v2.6.1/Shepot-2.6.1.zip" sparkle:edSignature="nGN5Cv9o5mNu7PVXs+K5eovs5Yna8DbjFNDGv8JbINWH4LUwv0BPotG+lvKSPvYHlubVZH8FDVLZ5HnDo+Z6Cw==" length="7254208" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>Shepot 2.6.0</title>
       <pubDate>Wed, 23 Dec 2026 12:15:00 +0000</pubDate>
       <sparkle:version>2.6.0</sparkle:version>
